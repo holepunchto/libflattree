@@ -1,6 +1,10 @@
 # libflattree
 
-Map a binary tree to a flat array in C. See `include/flattree.h` for the API.
+Map a binary tree to a flat array in C.
+
+## API
+
+See [`include/flattree.h`](include/flattree.h) for the public API.
 
 ## AI
 

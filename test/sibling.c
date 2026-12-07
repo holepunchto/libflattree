@@ -1,8 +1,8 @@
 #include <assert.h>
-#include "../include/flattree.h"
+#include <flattree.h>
 
 int
-main () {
+main() {
   assert(flat_tree_sibling(0) == 2);
   assert(flat_tree_sibling(2) == 0);
   assert(flat_tree_sibling(1) == 5);

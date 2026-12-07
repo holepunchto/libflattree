@@ -1,8 +1,8 @@
 #include <assert.h>
-#include "../include/flattree.h"
+#include <flattree.h>
 
 int
-main () {
+main() {
   assert(flat_tree_left_span(0) == 0);
   assert(flat_tree_right_span(0) == 0);
   assert(flat_tree_left_span(1) == 0);

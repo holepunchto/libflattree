@@ -1,8 +1,8 @@
 #include <assert.h>
-#include "../include/flattree.h"
+#include <flattree.h>
 
 int
-main () {
+main() {
   uint64_t roots[64];
   int len;
 

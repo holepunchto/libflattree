@@ -1,18 +1,13 @@
-set(tests
-  index
-  depth
-  offset
-  parent
-  sibling
-  children
-  spans
-  full-roots
-  iterator
+add_test_executables(
+  children.c
+  depth.c
+  full-roots.c
+  index.c
+  iterator.c
+  offset.c
+  parent.c
+  sibling.c
+  spans.c
+  LINK
+    flattree::headers
 )
-
-foreach(test IN LISTS tests)
-  add_executable(${test} ${test}.c)
-  target_link_libraries(${test} PRIVATE flattree)
-  add_test(NAME ${test} COMMAND ${test} WORKING_DIRECTORY ${PROJECT_SOURCE_DIR})
-  set_tests_properties(${test} PROPERTIES TIMEOUT 30)
-endforeach()
